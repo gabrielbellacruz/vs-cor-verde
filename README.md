@@ -1,4 +1,4 @@
-# Meu App
+# VS Cor Verde
 
 App de dados criado com o **Databricks Vibe Studio**: Databricks App (AppKit: React + Node.js),
 publicado por GitHub Actions com Databricks Asset Bundle.

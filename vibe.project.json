@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "project": {
-    "name": "Meu App",
-    "slug": "vibe-app",
-    "area": "geral"
+    "name": "VS Cor Verde",
+    "slug": "vs-cor-verde",
+    "area": "e2e-backend"
   },
   "apps": {
-    "dev": "vibe-app-dev",
-    "staging": "vibe-app-stg",
-    "prod": "vibe-app"
+    "dev": "vs-cor-verde-dev",
+    "staging": "vs-cor-verde-stg",
+    "prod": "vs-cor-verde"
   },
   "style": {
     "theme": "databricks",
